@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kırıkkale Tanıtım Sitesi</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+            transition: background-color 0.4s, color 0.4s;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url("https://upload.wikimedia.org/wikipedia/commons/8/8e/Kirikkale_city_view.jpg")
+            center/cover no-repeat;
+            height: 90vh;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title {
+            border-left: 6px solid #dc3545;
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+        }
+
+        /* DARK MODE */
+        .dark-mode {
+            background-color: #121212;
+            color: #f1f1f1;
+        }
+
+        .dark-mode .card {
+            background-color: #1e1e1e;
+            color: #f1f1f1;
+        }
+
+        .dark-mode footer {
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Kırıkkale</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="menu" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#genel">Genel</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tarih">Tarih</a></li>
+                <li class="nav-item"><a class="nav-link" href="#ekonomi">Ekonomi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gezilecek">Gezilecek</a></li>
+
+                <!-- Dark Mode Button -->
+                <li class="nav-item ms-lg-3">
+                    <button class="btn btn-outline-light btn-sm" onclick="temaDegistir()">
+                        🌙 / ☀️
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <div class="container text-center">
+        <h1 class="display-3 fw-bold">Kırıkkale</h1>
+        <p class="lead">Savunma Sanayii ve Üniversite Şehri</p>
+    </div>
+</div>
+
+<!-- Genel -->
+<section id="genel" class="container my-5">
+    <h2 class="section-title">Genel Bilgiler</h2>
+    <p>
+        Kırıkkale, İç Anadolu Bölgesi’nde yer alan ve Ankara’ya yakınlığıyla
+        dikkat çeken bir ildir. 1989 yılında il olmuş, sanayi ve eğitim alanında
+        hızla gelişmiştir.
+    </p>
+</section>
+
+<!-- Tarih -->
+<section id="tarih" class="container my-5">
+    <h2 class="section-title">Tarih</h2>
+    <p>
+        Hititler döneminden itibaren birçok medeniyete ev sahipliği yapmış olan
+        Kırıkkale, Cumhuriyet döneminde kurulan savunma sanayii tesisleriyle
+        modern bir şehir haline gelmiştir.
+    </p>
+</section>
+
+<!-- Ekonomi -->
+<section id="ekonomi" class="container my-5">
+    <h2 class="section-title">Ekonomi</h2>
+    <p>
+        Şehir ekonomisinin temelini savunma sanayii, metal ve petrokimya sektörü
+        oluşturur. Kırıkkale Üniversitesi sayesinde eğitim sektörü de önemli
+        bir paya sahiptir.
+    </p>
+</section>
+
+<!-- Gezilecek -->
+<section id="gezilecek" class="container my-5">
+    <h2 class="section-title">Gezilecek Yerler</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5>Celal Bayar Parkı</h5>
+                    <p>Şehrin en popüler dinlenme alanlarından biridir.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5>Silah Sanayi Müzesi</h5>
+                    <p>Kırıkkale’nin sanayi tarihini yansıtan önemli bir müzedir.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5>Kapulukaya Barajı</h5>
+                    <p>Doğa ve manzara severler için ideal bir gezi alanıdır.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center p-4">
+    © 2025 Kırıkkale Tanıtım Sitesi
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS -->
+<script>
+    function temaDegistir() {
+        document.body.classList.toggle("dark-mode");
+    }
+</script>
+
+</body>
+</html>
